@@ -1,0 +1,16 @@
+{
+  "name": "devdisk-doctor",
+  "owner": {
+    "name": "Ferhat Atagün"
+  },
+  "plugins": [
+    {
+      "name": "devdisk-doctor",
+      "source": "./",
+      "description": "Safe disk cleanup for iOS and JavaScript developers."
+    }
+  ],
+  "metadata": {
+    "description": "Safe disk cleanup for iOS and JavaScript developers."
+  }
+}

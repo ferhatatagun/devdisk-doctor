@@ -1,0 +1,8 @@
+{
+  "name": "devdisk-doctor",
+  "version": "0.1.0",
+  "description": "Find and safely reclaim disk space eaten by iOS and JavaScript builds. Read-only scan first, official cleaners only, never runs rm.",
+  "author": { "name": "Ferhat Atagün" },
+  "license": "MIT",
+  "keywords": ["ios", "xcode", "simulator", "disk-space", "cleanup", "skill"]
+}
